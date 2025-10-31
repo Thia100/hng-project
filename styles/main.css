@@ -1,0 +1,137 @@
+li {
+  list-style: none;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  color: #343a40;
+  background: #f5f7fa;
+  padding: 0 10px;
+}
+.page-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0 80px 0;
+}
+.page-nav a:nth-child(1) {
+  text-decoration: none;
+  background: #b8c0ff;
+  padding: 8px 10px;
+  border-radius: 14px;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid #8e8c8c;
+}
+.page-nav a:last-child {
+  background: #ffd6ff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 14px;
+  color: #343a40;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid #8e8c8c;
+}
+article {
+  max-width: 650px;
+  width: 100%;
+  margin: 10px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 40px 2px #dfdddd;
+}
+.profile-header {
+  position: relative;
+  background: linear-gradient(20deg, #ffd6ff, #c0adfa);
+  width: 100%;
+  padding: 100px;
+  margin-bottom: 100px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.profile-header img {
+  position: absolute;
+  bottom: -70px;
+  left: 20px;
+  max-width: 150px;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  border: 2px solid #eeecec;
+}
+.profile-card-content {
+  padding: 20px 10px;
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.time {
+  margin-top: 30px;
+  background: #b8c0ff;
+  font-size: 1.2rem;
+  color: #fff;
+  padding: 20px 10px;
+  border-radius: 12px;
+  word-break: break-all;
+}
+.bio,
+.connect,
+.hobbies,
+.dislike {
+  margin-top: 30px;
+}
+.connect ul,
+.hobbies ul,
+.dislike ul {
+  margin-top: 10px;
+  display: flex;
+  padding-left: 0;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.hobbies ul li,
+.dislike ul li {
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #343a40;
+  font-size: 0.9rem;
+}
+.hobbies ul li {
+  background: #c6f6d5;
+  color: #22543d;
+}
+.dislike ul li {
+  background: #fed7d7;
+  color: #742a2a;
+}
+.connect a {
+  text-decoration: none;
+  background-color: #b8c0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.connect ul li:nth-child(2n) a {
+  background-color: #bbd0ff;
+}
+.connect a:hover,
+.page-nav a:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.connect a:focus,
+.connect ul li:nth-child(2n) a:focus {
+  background: #e7c6ff;
+  outline: 2px solid #343a40;
+  outline-offset: 2px;
+}
+.connect a i {
+  color: #fff;
+  transition: 0.3s;
+  font-size: 1.3rem;
+}
